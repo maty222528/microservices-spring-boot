@@ -1,0 +1,22 @@
+﻿# Variables de entorno y secretos
+# .env
+# .env.*
+# !.env.example
+
+# Maven / Java
+**/target/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+workspace/
+
+# Archivos temporales y generados
+**/HELP.md
+**/mapper-scan.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
